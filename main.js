@@ -41,8 +41,16 @@
     });
 
     document.documentElement.lang = lang;
-    // The button always advertises the language you'd switch *to*.
-    if (label) label.textContent = lang === 'en' ? 'ES' : 'EN';
+    // The button shows the language you are CURRENTLY reading, not the one
+    // you'd switch to. Advertising the target reads as a label for the page
+    // ("this page is in Spanish") to anyone who doesn't already know the
+    // convention, which is exactly backwards. The globe icon carries the
+    // "this switches something" meaning; the text just says where you are.
+    //
+    // aria-label still describes the ACTION, because a screen reader
+    // announces it as a button and "EN" alone would say nothing about what
+    // pressing it does.
+    if (label) label.textContent = lang === 'en' ? 'EN' : 'ES';
     if (btn) btn.setAttribute('aria-label', lang === 'en' ? 'Cambiar a español' : 'Switch to English');
 
     try { localStorage.setItem(STORE, lang); } catch (e) { /* ignore */ }

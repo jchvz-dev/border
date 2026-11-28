@@ -11,6 +11,7 @@ window.BORDER_COPY = {
 
   en: {
     'nav.modes':   'Modes',
+    'nav.pro':     'border Pro',
     'nav.privacy': 'Privacy',
     'nav.faq':     'FAQ',
     'nav.cta':     'Get the app',
@@ -79,6 +80,25 @@ window.BORDER_COPY = {
 
     /* ── Download + footer ─────────────────────────────────────────────── */
 
+    /* ── border Pro ────────────────────────────────────────────────────
+       No prices here. Both stores localise by storefront, so any number
+       written into the site is wrong for most readers — and the app's own
+       paywall already shows the live, correct one. */
+
+    'pro.title': 'All of the above, plus more!',
+    'pro.lede':  'Try border Pro! Forget about ads and use tools built for people who cross often: set alerts to speed up your crossing, check your history, and study how the lines behave.',
+
+    'pro.f1.t': 'Lane alerts',
+    'pro.f1.b': 'Pick a lane and a wait time. We notify you when it drops.',
+    'pro.f2.t': 'Hourly charts',
+    'pro.f2.b': 'Watch how a line moved through the day against its own average, so you can decide with better information.',
+    'pro.f3.t': 'History',
+    'pro.f3.b': 'All your reports and the crossings you have timed, in one place.',
+    'pro.f4.t': 'No ads',
+    'pro.f4.b': 'No ads, no distractions. Just the information you need.',
+
+    'pro.note': 'Monthly or yearly subscription, with a free trial for new subscribers, cancellable at any time from your Apple or Google account. Check current prices inside the app.',
+
     'dl.title': 'Check the line<br />before you go.',
     'dl.lede':  'Free on iPhone and Android, in English and Spanish.',
 
@@ -98,6 +118,7 @@ window.BORDER_COPY = {
 
   es: {
     'nav.modes':   'Modos',
+    'nav.pro':     'border Pro',
     'nav.privacy': 'Privacidad',
     'nav.faq':     'Preguntas',
     'nav.cta':     'Descarga la app',
@@ -165,6 +186,22 @@ window.BORDER_COPY = {
     'faq.a6': 'Sigue los pasos para eliminar tu cuenta →',
 
     /* ── Download + footer ─────────────────────────────────────────────── */
+
+    /* ── border Pro ────────────────────────────────────────────────────── */
+
+    'pro.title': '\u00a1Todo lo anterior, y m\u00e1s!',
+    'pro.lede':  '\u00a1Prueba border Pro! Olv\u00eddate de anuncios y utiliza herramientas dise\u00f1adas para quienes cruzan seguido: programa alertas para agilizar tu cruce, consulta tu historial y analiza el comportamiento de las filas.',
+
+    'pro.f1.t': 'Alertas de carril',
+    'pro.f1.b': 'Elige una fila y el tiempo de espera. Nosotros te notificamos cuando baje.',
+    'pro.f2.t': 'Gr\u00e1ficas por hora',
+    'pro.f2.b': 'Observa c\u00f3mo se movi\u00f3 la fila durante el d\u00eda, comparado con su propio promedio, para tomar decisiones mejor informadas.',
+    'pro.f3.t': 'Historial',
+    'pro.f3.b': 'Todos tus reportes y los cruces que has cronometrado, en un solo lugar.',
+    'pro.f4.t': 'Sin anuncios',
+    'pro.f4.b': 'Sin anuncios ni distracciones. Solo la informaci\u00f3n que necesitas.',
+
+    'pro.note': 'Suscripci\u00f3n mensual o anual, con prueba gratis para nuevos suscriptores, cancelable en cualquier momento desde tu cuenta de Apple o Google. Consulta los precios vigentes dentro de la app.',
 
     'dl.title': 'Revisa la fila<br />antes de salir.',
     'dl.lede':  'Gratis en iPhone y Android, en español e inglés.',
